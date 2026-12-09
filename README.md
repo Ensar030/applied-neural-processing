@@ -72,9 +72,10 @@ The gas test additionally needs Mekanism and Applied Mekanistics in `libs/test/`
 
 ## Credits and license
 
-The code is All Rights Reserved.
+The code and all own assets are licensed under the GNU Lesser General Public License v3.0 only (LGPL-3.0-only), the
+same as Applied Energistics 2. See `LICENSE` and `LICENSE-GPL`.
 
-Some textures are recoloured from other mods. Their licences apply to those files:
+Some textures are recoloured from other mods. Their own licences apply to those files:
 
 - The pattern textures are derived from Applied Energistics 2 (CC BY-NC-SA 3.0). Because of them, the mod must not be
   used commercially.
