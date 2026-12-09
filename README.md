@@ -1,5 +1,7 @@
 # Applied Neural Processing
 
+![Applied Neural Processing](docs/banner.png)
+
 An addon for **Applied Energistics 2** (NeoForge 1.21.1) that plans whole recipe trees for you and runs them on any
 machine.
 
