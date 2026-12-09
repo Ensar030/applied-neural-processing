@@ -1,0 +1,9 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "top": { "item": "aenpu:neural_processor_press" },
+    "middle": { "item": "aenpu:charged_neural_crystal" }
+  },
+  "mode": "inscribe",
+  "result": { "count": 1, "id": "aenpu:printed_neural_circuit" }
+}

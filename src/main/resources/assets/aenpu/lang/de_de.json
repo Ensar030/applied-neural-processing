@@ -1,0 +1,16 @@
+{
+  "itemGroup.aenpu": "Applied Neural Processing",
+  "block.aenpu.neural_cortex": "Neural Cortex",
+  "item.aenpu.neural_pattern": "Neural Pattern",
+  "item.aenpu.synapse_bus": "Synapse Bus",
+  "tooltip.aenpu.neural_pattern.steps": "Enthält %s Schritte",
+  "item.aenpu.neural_crystal": "Neuralkristall",
+  "item.aenpu.charged_neural_crystal": "Aufgeladener Neuralkristall",
+  "item.aenpu.neural_processor_press": "Neural-Prozessor-Presse",
+  "item.aenpu.printed_neural_circuit": "Gedruckter Neuralschaltkreis",
+  "item.aenpu.neural_processor": "Neural Processor",
+  "item.aenpu.blank_neural_pattern": "Leeres Neural Pattern",
+  "item.aenpu.neural_planning_terminal": "Neural Planning Terminal",
+  "jei.aenpu.neural_pattern": "Neural Pattern",
+  "jei.aenpu.neural_pattern.step": "Schritt %s/%s - %s"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "includes": ["../common/common.json", "../common/player_inventory.json", "../common/toolbox.json"],
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "item.aenpu.synapse_bus" },
+      "position": { "left": 8, "top": 6 }
+    }
+  },
+  "widgets": {
+    "search": { "left": 8, "top": 28, "width": 120, "height": 12 },
+    "scrollbar": { "left": 162, "top": 43, "height": 98 },
+    "clear": { "left": 136, "top": 144, "width": 33, "height": 12 }
+  }
+}

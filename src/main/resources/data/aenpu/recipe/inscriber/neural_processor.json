@@ -1,0 +1,10 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "top": { "item": "aenpu:printed_neural_circuit" },
+    "middle": { "item": "minecraft:redstone" },
+    "bottom": { "item": "ae2:printed_silicon" }
+  },
+  "mode": "press",
+  "result": { "count": 1, "id": "aenpu:neural_processor" }
+}

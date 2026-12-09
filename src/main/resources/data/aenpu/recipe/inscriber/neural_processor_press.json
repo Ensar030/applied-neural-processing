@@ -1,0 +1,10 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "top": { "item": "ae2:calculation_processor_press" },
+    "middle": { "item": "aenpu:charged_neural_crystal" },
+    "bottom": { "item": "ae2:engineering_processor_press" }
+  },
+  "mode": "press",
+  "result": { "count": 1, "id": "aenpu:neural_processor_press" }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "includes": ["../common/common.json", "../common/player_inventory.json"],
+  "slots": {
+    "ENCODED_PATTERN": {
+      "left": 8,
+      "top": 45,
+      "grid": "HORIZONTAL"
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "block.aenpu.neural_cortex" },
+      "position": { "left": 8, "top": 6 }
+    },
+    "patterns_title": {
+      "text": { "translate": "gui.aenpu.cortex.patterns" },
+      "position": { "left": 8, "top": 34 }
+    },
+    "sub_patterns_title": {
+      "text": { "translate": "gui.aenpu.cortex.sub_patterns" },
+      "position": { "left": 8, "top": 78 }
+    }
+  },
+  "widgets": {
+    "openPriority": { "left": 152, "top": -5, "width": 20, "height": 20 },
+    "scrollbar": { "left": 161, "top": 89, "height": 90 }
+  }
+}

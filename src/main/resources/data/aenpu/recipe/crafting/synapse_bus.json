@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "ae2:import_bus" },
+    { "item": "ae2:export_bus" },
+    { "item": "aenpu:neural_processor" }
+  ],
+  "result": { "count": 1, "id": "aenpu:synapse_bus" }
+}

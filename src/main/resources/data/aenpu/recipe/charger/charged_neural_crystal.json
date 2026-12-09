@@ -1,0 +1,5 @@
+{
+  "type": "ae2:charger",
+  "ingredient": { "item": "aenpu:neural_crystal" },
+  "result": { "count": 1, "id": "aenpu:charged_neural_crystal" }
+}

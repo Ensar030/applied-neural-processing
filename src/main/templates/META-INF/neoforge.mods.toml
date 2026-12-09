@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "Ensar"
+description = '''Neural Processing for Applied Energistics 2.
+Plan whole recipe trees in a node graph, encode them as Neural Patterns and let the
+Neural Cortex drive every machine through Synapse Buses.'''
+
+[[dependencies."${mod_id}"]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version},1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "ae2"
+type = "required"
+reason = "Applied Neural Processing is an addon for Applied Energistics 2."
+versionRange = "[19.2.20,19.3)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "jei"
+type = "optional"
+reason = "Recipe source for the Neural terminals."
+versionRange = "[19,)"
+ordering = "NONE"
+side = "CLIENT"

@@ -1,0 +1,9 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "top": { "item": "aenpu:neural_processor_press" },
+    "middle": { "item": "minecraft:iron_block" }
+  },
+  "mode": "inscribe",
+  "result": { "count": 1, "id": "aenpu:neural_processor_press" }
+}

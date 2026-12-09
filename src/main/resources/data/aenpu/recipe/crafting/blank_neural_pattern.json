@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ "FBF", "BNB", "FBF" ],
+  "key": {
+    "F": { "item": "ae2:fluix_crystal" },
+    "B": { "item": "ae2:blank_pattern" },
+    "N": { "item": "aenpu:neural_processor" }
+  },
+  "result": { "count": 1, "id": "aenpu:blank_neural_pattern" }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ "NEN", " P " ],
+  "key": {
+    "N": { "item": "aenpu:neural_processor" },
+    "E": { "item": "ae2:engineering_processor" },
+    "P": { "item": "ae2:pattern_provider" }
+  },
+  "result": { "count": 1, "id": "aenpu:neural_cortex" }
+}

@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [ { "type": "neoforge:mod_loaded", "modid": "advanced_ae" } ],
+  "type": "advanced_ae:reaction",
+  "input_energy": 1300000,
+  "input_fluid": { "amount": 1000, "ingredient": { "fluid": "minecraft:water" } },
+  "input_items": [ { "amount": 64, "ingredient": { "item": "aenpu:neural_crystal" } } ],
+  "output": { "#": 64, "#t": "ae2:i", "id": "aenpu:charged_neural_crystal" }
+}

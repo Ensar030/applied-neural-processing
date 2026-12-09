@@ -1,0 +1,104 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = "${mod_version}+mc${minecraft_version}"
+group = 'com.ensar'
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Game tests live in their own source set: they run in the dev server but never ship in the jar.
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    addModdingDependenciesTo(sourceSets.gametest)
+
+    runs {
+        client {
+            client()
+            // own game dir: it holds JEI, which the headless test server must not load
+            gameDirectory = project.file('run-client')
+            // gradlew runClient -PguideCheck: GuideME compiles every AE2 guide page at startup and logs errors
+            if (project.hasProperty('guideCheck')) {
+                jvmArgument '-Dguideme.validateAtStartup=ae2:guide'
+            }
+        }
+        server {
+            server()
+            gameDirectory = project.file('run')
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            gameDirectory = project.file('run')
+            sourceSet = sourceSets.gametest
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'aenpu'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.gametest)
+        }
+    }
+}
+
+dependencies {
+    // Compiled against the exact jars of the modpack (AE2 19.2.20, GuideME 21.1.22, JEI, ae2jeiintegration).
+    // At runtime the modpack provides them; nothing is bundled. Dev runs load them from run/mods.
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+    gametestCompileOnly fileTree(dir: 'libs', include: ['*.jar'])
+    // gas tests only: Mekanism + Applied Mekanistics from the modpack (main code never touches them)
+    gametestCompileOnly fileTree(dir: 'libs/test', include: ['*.jar'])
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version: minecraft_version,
+            neo_version      : neo_version,
+            mod_id           : mod_id,
+            mod_name         : mod_name,
+            mod_version      : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+// every game test run starts from an empty world
+tasks.matching { it.name == 'runGameTestServer' }.configureEach {
+    doFirst { delete 'run/world' }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:deprecation'
+}
+
+// ---- unit tests for the Minecraft-free planner core (com.ensar.aenpu.calc) ----
+repositories {
+    mavenCentral()
+}
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    testLogging { events 'failed'; exceptionFormat 'full' }
+}

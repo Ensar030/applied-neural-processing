@@ -1,0 +1,15 @@
+.gradle/
+build/
+run/
+run-client/
+*.log
+.idea/
+out/
+# third-party jars from the modpack: not redistributed (see README, Building)
+libs/
+# planning notes, store description and review renders stay local
+PLAN.md
+DESCRIPTION.md
+art/review/
+art/ref/
+art/__pycache__/

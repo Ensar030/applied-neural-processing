@@ -1,0 +1,20 @@
+neural_processor.png and printed_neural_circuit.png
+
+Based on concurrent_processor.png and concurrent_processor_print.png from ExtendedAE by GlodBlock
+(https://github.com/GlodBlock/ExtendedAE), licensed under the GNU Lesser General Public License v3.0 (LGPL-3.0).
+
+Changes: recoloured (teal replaced by violet), 2026-12-09. The shapes and pixels are unchanged,
+except that neural_processor.png has a different pattern of red lines on its top face
+and is animated (frame strip plus neural_processor.png.mcmeta), 2026-12-09.
+These two files are distributed under LGPL-3.0 as well: https://www.gnu.org/licenses/lgpl-3.0.html
+
+
+blank_neural_pattern.png and neural_pattern.png
+
+Based on blank_pattern.png and processing_pattern.png from Applied Energistics 2 (version 19.2.20)
+by the AE2 team (Ridanisaurus Rid, AlgorithmX2 and contributors), https://github.com/AppliedEnergistics/Applied-Energistics-2,
+licensed under Creative Commons Attribution-NonCommercial-ShareAlike 3.0 (CC BY-NC-SA 3.0).
+
+Changes: recoloured (violet glass and tint, white lines on the blank pattern, red lines on the encoded pattern),
+2026-12-09. The shapes and pixels are unchanged.
+These two files are distributed under CC BY-NC-SA 3.0 as well: https://creativecommons.org/licenses/by-nc-sa/3.0/
